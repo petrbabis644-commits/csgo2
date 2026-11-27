@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "csgocases",
+  "version": "${version}",
+  "name": "CS Cases",
+  "description": "Open CS-style cases with coins, collect knives, guns and stickers, sell them, and customize them in a 3D viewer. Press Left Arrow to open.",
+  "authors": ["JJfrags"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.jjfrags.csgocases.CsgoCasesClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
